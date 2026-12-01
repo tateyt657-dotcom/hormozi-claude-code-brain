@@ -42,13 +42,13 @@ Most roofers have tried something.
 
 A website a mate built. A Facebook page. Maybe an agency that sent you reports full of clicks and impressions. None of that pays for a van.
 
-Here's the real problem. Even when a new enquiry comes in, it leaks. Someone calls at 11 in the morning. You're up a ladder. You ring back at 7 at night. They've already booked the next roofer on Google.
+Here's the real problem. Even when new work comes in, it leaks. You go out, measure up and send a quote. Then you hear nothing. You mean to chase it, but you're on a roof all week. By the time you ring, they've gone with someone else.
 
-Nobody has joined up the three bits that matter. A site that turns visitors into enquiries. Ads that reach people who need a roofer right now. And follow-up that answers every enquiry fast, even when you're on the tools.
+Nobody has joined up the three bits that matter. A site that turns visitors into enquiries. Ads that reach people who need a roofer right now. And follow-up that chases every quote, even when you're on the tools.
 
 ### 5. Cost of waiting (2:15 to 2:35)
 
-Think about how many calls you missed last month. If even two of those were jobs at £[average job value], that's £[X] that went to someone else.
+Think about how many quotes went cold last month. If even two of those were jobs at £[average job value], that's £[X] that went to someone else.
 
 That happens every month you leave it.
 
@@ -56,11 +56,11 @@ That happens every month you leave it.
 
 There are three steps.
 
-**One.** We build your site first. You see a mock-up before anything goes live, so you know what you're getting.
+**One.** We build you a custom site. You see a mock-up before anything goes live, so you know what you're getting.
 
 **Two.** We run Google Ads for the searches that mean someone needs a roofer now. Things like "roof leak repair near me". Only in the areas you cover.
 
-**Three.** Every enquiry gets a WhatsApp message within [X] minutes, automatically. The customer hears back while you're still on the roof. You pick it up when you come down.
+**Three.** Every quote you send gets followed up for you. The system chases it on WhatsApp until the customer says yes or no. You stop losing jobs just because you were too busy to chase.
 
 ### 7. Why us (3:30 to 3:50)
 
@@ -70,7 +70,7 @@ Other agencies report clicks. We report one number: completed, paid jobs. That's
 
 Here's the deal.
 
-If you don't get [X] completed jobs in your first 90 days, our fee stops. We keep working for free until you get there.
+Before we start, we agree a job target with you. If you don't hit it in your first 90 days, our fee stops. We keep working for free until you get there.
 
 A completed job means a job from an enquiry we brought in, that you quoted, finished, and got paid for in full.
 
@@ -88,7 +88,7 @@ You might be thinking a few things.
 
 ### 10. Price and next step (4:50 to 5:15)
 
-It's £[setup] to set up. Then £1,200 every four weeks for us to run it. Plus your ad spend, which you pay to Google.
+It's £[setup] to set up. Then £1,200 every four weeks for us to run it. Plus at least £1,000 every four weeks in ad spend, which you pay straight to Google.
 
 If you want to see whether it would work in your area, book a 15-minute call below. I'll show you what roofing searches look like in your postcode, live on the call. If it's not a fit, I'll tell you.
 
@@ -97,8 +97,6 @@ The button's right under this video.
 ---
 
 ## VSL 2: GHL offer page (£287/month), about 2.5 minutes
-
-This script assumes the £287/month offer is the follow-up system on its own. If that's wrong, tell me and I'll rewrite it.
 
 Change the first line to match the ad that sends people here. If the ad says "missed calls", the video opens on missed calls.
 
@@ -122,9 +120,9 @@ When you miss a call, the customer gets a text in seconds. It says you're on a j
 
 Every enquiry, from a call, a form or Facebook, gets a WhatsApp reply in [X] minutes.
 
-[If they don't book after your quote, they get a friendly nudge on day 2, 5 and 10.]
+When you send a quote, they get a friendly nudge on day [2, 5 and 10] until they say yes or no.
 
-[When a job's done, they get a link to leave you a Google review.]
+When a job's done, they get a link to leave you a Google review.
 
 And you see every enquiry on your phone, so nothing gets lost in your texts.
 
