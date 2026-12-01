@@ -39,7 +39,7 @@ I read www.powellmarketinguk.co.uk on 1 December 2026. It's a single Wix page. T
 |---|---|---|
 | 1 | **No way to act.** The scraper found no button, booking link, form, phone number or email. | A roofer who's sold has nowhere to go. This is the biggest leak on the site. |
 | 2 | **No video.** The page is called "vsl" but has no video on it. | The VSL does the selling before the call. Without it, every call starts cold. |
-| 3 | **60 days vs 90 days.** The headline says 60 days. The proof says 90 days. Your new offer swaps the time limit for a job target. | Mixed numbers make a buyer doubt the promise. |
+| 3 | **60 days vs 90 days.** The headline says 60 days. The proof says 90 days. Your new guarantee is 90 days. | Mixed numbers make a buyer doubt the promise. |
 | 4 | **No guarantee terms.** "Work for free" isn't defined. | A sceptical roofer assumes there's a catch. Spelled-out terms remove the doubt. |
 | 5 | **No price.** | Buyers can't tell if it's £300 or £3,000. Many won't book a call to find out. |
 | 6 | **No process.** Nothing says what you actually do. | "Google Ads" alone sounds like every other agency. |
@@ -63,7 +63,7 @@ Note: Wix builds some buttons with JavaScript, so a scraper can miss them. If yo
 
 **1. Hero**
 - Headline: "More completed jobs for roofers, or we work for free until there are."
-- Subhead: "We agree a job target with you before we start. You don't pay our monthly fee until you hit it."
+- Subhead: "We agree a job target with you. You don't pay our monthly fee until you hit it. Miss it in 90 days and we send your £750 back."
 - VSL directly under the subhead.
 - Button: "Book a 15-minute call"
 - Line under the button: "No contract to sign on the call. If it's not a fit, I'll tell you."
@@ -86,8 +86,9 @@ Note: Wix builds some buttons with JavaScript, so a scraper can miss them. If yo
 See the draft wording in Part 4.
 
 **6. Price**
-- Deposit: £750 to get started.
+- Deposit: £750 to get started. It covers building the whole system. If you don't hit the target in 90 days, you get it back.
 - Our fee: £1,200 every 4 weeks. It only starts once you hit the job target we agreed.
+- Contract: just the 90-day guarantee period.
 - Ad spend: £1,000 every 4 weeks minimum, paid by you straight to Google. We never touch it.
 
 **7. Who it's for and who it's not for**
@@ -110,7 +111,7 @@ See the draft wording in Part 4.
 
 **Job:** Get roofers to start the 28-day free trial.
 **Problem it solves:** Missed leads, and leads going cold because the reply was too slow.
-**Traffic:** No ad is running yet. When you build one, make the page headline repeat the ad's main promise. A visitor should know in 2 seconds they're in the right place.
+**Traffic:** Cold email. The page headline should repeat the main promise in your emails, so a visitor knows in 2 seconds they're in the right place.
 **Navigation:** None. This page has one exit, the CTA. Don't link back to the home page.
 
 > **The £287/month offer (confirmed):** your lead follow-up system on its own, built on GoHighLevel, without the website or Google Ads. It catches every enquiry a roofer already gets. That means missed-call text-back, instant WhatsApp replies and a simple list of quotes. It also chases quotes and asks for a review after each job. It suits roofers who already get enquiries but lose some of them.
@@ -119,9 +120,9 @@ See the draft wording in Part 4.
 
 **1. Hero**
 - Headline: "Stop losing roofing jobs to slow replies."
-- Subhead: "Every enquiry gets a reply in [X] minutes, even when you're up a ladder. Try it free for 28 days."
+- Subhead: "Every enquiry gets a reply in [X] minutes, even when you're up a ladder. Try it free for 28 days. No card needed."
 - VSL under the subhead.
-- Button: "Start my 28-day free trial"
+- Button: "Start my free trial"
 
 **2. The problem, in one picture**
 - "You miss a call at 11am. You ring back at 7pm. They've already booked someone."
@@ -140,7 +141,7 @@ See the draft wording in Part 4.
 
 **5. Price and terms**
 - Free for 28 days. Then £287 every 4 weeks.
-- [Card needed to start the trial: yes or no?] [After the trial: cancel any time, or a minimum term?]
+- No card needed to start. Cancel any time.
 - No guarantee. The free trial does that job: they see it working before they pay a penny.
 
 **6. FAQs** (short: price, what happens after the trial, setup time, "do I need to be techy?", cancelling)
@@ -158,7 +159,11 @@ This replaces the "60 days" promise on your current site. Take the old wording o
 
 > **The Completed Jobs Guarantee**
 >
-> You pay a £750 deposit to get started. Then we agree a job target with you, based on your area and how much work you can take on. You don't pay our £1,200 fee until you hit that target. Until then, we work for free.
+> You pay a £750 deposit to get started. That covers building the whole system. Then we agree a job target with you, based on your area and how much work you can take on.
+>
+> You don't pay our £1,200 fee until you hit that target. Until then, we work for free.
+>
+> If you don't hit the target in 90 days, we send your £750 back.
 >
 > **What counts as a completed job:**
 > 1. It came from an enquiry our system brought in or tracked: a call to the tracked number, a form, or a WhatsApp message.
@@ -174,31 +179,30 @@ This replaces the "60 days" promise on your current site. Take the old wording o
 >
 > **What the guarantee doesn't cover:**
 > - Your ad spend. That goes to Google, not to us.
-> - The £750 deposit. [Say what it covers and whether it's ever refunded.]
 > - Jobs you turn down, can't fit in, or price out of.
 
 Why this matters: Hormozi's Closing playbook says a guarantee makes "not buying" the riskiest option. But it only works if the buyer believes it. Clear terms are what make it believable.
 
 Three things to keep in mind:
 - **Setting each client's target.** Agree it on the call and write it in the client's agreement. Set it below what you expect them to hit. For reference, your case study did 9 in 90 days on £2,500 of ad spend.
-- **Your cash flow.** You carry the cost of the work until the target is hit. A target that takes 6 months means 6 months unpaid. Aim for targets most clients hit within [60 to 90] days.
-- **"Free" means the £1,200 fee only.** The deposit and ad spend are still paid. The VSL says this too, so nobody feels tricked later.
+- **Your downside.** If a client misses, you've built the system, worked 90 days unpaid, and refunded £750. Only set targets you're confident they'll hit in 90 days.
+- **Ad spend is never refunded.** It goes to Google. The VSL says this too, so nobody feels tricked later.
 
 ---
 
 ## Part 5: Home page FAQs
 
 **How much does it cost?**
-A £750 deposit to start. Our fee is £1,200 every 4 weeks, but it only starts once you hit the job target we agree. You also pay your ad spend, at least £1,000 every 4 weeks, straight to Google.
+A £750 deposit to start, which covers building the whole system. Our fee is £1,200 every 4 weeks, but it only starts once you hit the job target we agree. You also pay your ad spend, at least £1,000 every 4 weeks, straight to Google.
 
 **How long until I see results?**
-Ads usually start bringing enquiries in the first [1 to 2 weeks]. Roofing jobs then take time to quote, book, finish and get paid. That's why our fee doesn't start until the jobs are done and paid for.
+Ads usually start bringing enquiries in the first [1 to 2 weeks]. Roofing jobs then take time to quote, book, finish and get paid. That's why the guarantee runs for 90 days, and our fee doesn't start until the jobs are done and paid for.
 
 **What if it doesn't work?**
-We agree a job target with you before we start. You don't pay our fee until you hit it. The full terms are above.
+We agree a job target with you before we start. You don't pay our fee until you hit it. If you don't hit it in 90 days, we send your £750 deposit back. The full terms are above.
 
 **Do I have to sign a long contract?**
-[Your answer.]
+No. The only commitment is the 90-day guarantee period.
 
 **I've been burned by an agency before. Why is this different?**
 We don't report clicks or impressions. We report paid jobs, from your own Google Ads account. And if we don't deliver, we don't get paid.

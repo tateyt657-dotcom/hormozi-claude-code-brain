@@ -70,7 +70,9 @@ Other agencies report clicks. We report one number: completed, paid jobs. That's
 
 Here's the deal.
 
-You pay a £750 deposit to get started. Then we agree a job target with you. You don't pay our £1,200 fee until you hit it. Until then, we work for free.
+You pay a £750 deposit to get started. That covers building the whole system. Then we agree a job target with you. You don't pay our £1,200 fee until you hit it. Until then, we work for free.
+
+And if you don't hit the target in 90 days, we send your £750 back.
 
 A completed job means a job from an enquiry we brought in, that you quoted, finished, and got paid for in full.
 
@@ -88,7 +90,7 @@ You might be thinking a few things.
 
 ### 10. Price and next step (4:50 to 5:15)
 
-So it's a £750 deposit to start. At least £1,000 every four weeks in ad spend, which you pay straight to Google. And our £1,200 every four weeks only starts once you've hit your target.
+So it's a £750 deposit to start, and you get it back if we miss. At least £1,000 every four weeks in ad spend, which you pay straight to Google. And our £1,200 every four weeks only starts once you've hit your target. The only commitment is the 90 days.
 
 If you want to see whether it would work in your area, book a 15-minute call below. I'll show you what roofing searches look like in your postcode, live on the call. If it's not a fit, I'll tell you.
 
@@ -98,7 +100,7 @@ The button's right under this video.
 
 ## VSL 2: GHL offer page (£287 every 4 weeks), about 2.5 minutes
 
-There's no ad for this yet. When you make one, open the video on the same problem the ad leads with.
+Traffic comes from cold email. Open the video on the same problem your emails lead with.
 
 ### 1. Hook (0:00 to 0:20)
 
@@ -140,11 +142,11 @@ And you see every enquiry on your phone, so nothing gets lost in your texts.
 
 "What if it doesn't work for me?" Then you don't pay. You get 28 days free to see it working on your own enquiries.
 
-"Am I locked in?" [Your terms after the trial. Example: "No. Cancel any time."]
+"Am I locked in?" No. Cancel any time.
 
 ### 6. Price and next step (2:10 to 2:30)
 
-Try it free for 28 days. After that, it's £287 every four weeks.
+Try it free for 28 days. You don't need a card to start. After that, it's £287 every four weeks, and you can cancel any time.
 
 If one saved enquiry turns into one roof, it's paid for itself many times over.
 
