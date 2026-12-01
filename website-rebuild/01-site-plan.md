@@ -39,7 +39,7 @@ I read www.powellmarketinguk.co.uk on 1 December 2026. It's a single Wix page. T
 |---|---|---|
 | 1 | **No way to act.** The scraper found no button, booking link, form, phone number or email. | A roofer who's sold has nowhere to go. This is the biggest leak on the site. |
 | 2 | **No video.** The page is called "vsl" but has no video on it. | The VSL does the selling before the call. Without it, every call starts cold. |
-| 3 | **60 days vs 90 days.** The headline says 60 days. The proof says 90 days. Your new guarantee is 90 days. | Mixed numbers make a buyer doubt the promise. |
+| 3 | **60 days vs 90 days.** The headline says 60 days. The proof says 90 days. Your new offer swaps the time limit for a job target. | Mixed numbers make a buyer doubt the promise. |
 | 4 | **No guarantee terms.** "Work for free" isn't defined. | A sceptical roofer assumes there's a catch. Spelled-out terms remove the doubt. |
 | 5 | **No price.** | Buyers can't tell if it's £300 or £3,000. Many won't book a call to find out. |
 | 6 | **No process.** Nothing says what you actually do. | "Google Ads" alone sounds like every other agency. |
@@ -63,7 +63,7 @@ Note: Wix builds some buttons with JavaScript, so a scraper can miss them. If yo
 
 **1. Hero**
 - Headline: "More completed jobs for roofers, or we work for free until there are."
-- Subhead: "We agree a job target with you before we start. If you don't hit it in 90 days, our fee stops and we keep working until you do."
+- Subhead: "We agree a job target with you before we start. You don't pay our monthly fee until you hit it."
 - VSL directly under the subhead.
 - Button: "Book a 15-minute call"
 - Line under the button: "No contract to sign on the call. If it's not a fit, I'll tell you."
@@ -86,8 +86,8 @@ Note: Wix builds some buttons with JavaScript, so a scraper can miss them. If yo
 See the draft wording in Part 4.
 
 **6. Price**
-- Setup: £[X], one-off.
-- Management: £1,200 every 4 weeks.
+- Deposit: £750 to get started.
+- Our fee: £1,200 every 4 weeks. It only starts once you hit the job target we agreed.
 - Ad spend: £1,000 every 4 weeks minimum, paid by you straight to Google. We never touch it.
 
 **7. Who it's for and who it's not for**
@@ -106,10 +106,11 @@ See the draft wording in Part 4.
 
 ---
 
-## Part 3: GHL offer page (£287/month)
+## Part 3: GHL offer page (£287 every 4 weeks)
 
-**Job:** Turn traffic from the £287/month ads into [sign-ups / booked calls].
-**Rule:** Message match. The headline must repeat the ad's main promise word for word. A visitor should know in 2 seconds they're in the right place.
+**Job:** Get roofers to start the 28-day free trial.
+**Problem it solves:** Missed leads, and leads going cold because the reply was too slow.
+**Traffic:** No ad is running yet. When you build one, make the page headline repeat the ad's main promise. A visitor should know in 2 seconds they're in the right place.
 **Navigation:** None. This page has one exit, the CTA. Don't link back to the home page.
 
 > **The £287/month offer (confirmed):** your lead follow-up system on its own, built on GoHighLevel, without the website or Google Ads. It catches every enquiry a roofer already gets. That means missed-call text-back, instant WhatsApp replies and a simple list of quotes. It also chases quotes and asks for a review after each job. It suits roofers who already get enquiries but lose some of them.
@@ -117,13 +118,14 @@ See the draft wording in Part 4.
 ### Section order
 
 **1. Hero**
-- Headline: [mirror the ad. Example: "Stop losing roofing jobs to missed calls."]
-- Subhead: "Every enquiry gets a reply in [X] minutes, even when you're up a ladder. £287 a month."
+- Headline: "Stop losing roofing jobs to slow replies."
+- Subhead: "Every enquiry gets a reply in [X] minutes, even when you're up a ladder. Try it free for 28 days."
 - VSL under the subhead.
-- Button: "[Start now / Book a setup call]"
+- Button: "Start my 28-day free trial"
 
 **2. The problem, in one picture**
 - "You miss a call at 11am. You ring back at 7pm. They've already booked someone."
+- "Or a form comes in while you're on a roof. By the time you reply, they've gone cold."
 
 **3. What you get** (bullets, one line each)
 - Missed-call text-back
@@ -137,26 +139,26 @@ See the draft wording in Part 4.
 - [Any result from this system alone. Example: "Before: 4 in 10 enquiries got a reply the same day. After: 10 in 10."]
 
 **5. Price and terms**
-- £287 a month. [Setup fee: £X or none.] [Minimum term: X months or cancel any time.]
+- Free for 28 days. Then £287 every 4 weeks.
+- [Card needed to start the trial: yes or no?] [After the trial: cancel any time, or a minimum term?]
+- No guarantee. The free trial does that job: they see it working before they pay a penny.
 
-**6. Guarantee** [your call: see question 8]
+**6. FAQs** (short: price, what happens after the trial, setup time, "do I need to be techy?", cancelling)
 
-**7. FAQs** (short: price, setup time, "do I need to be techy?", cancelling)
+**7. CTA again**
 
-**8. CTA again**
-
-**9. Next step up** (small, below the FAQs)
+**8. Next step up** (small, below the FAQs)
 - "Want us to bring you the enquiries too? See the full system." This makes the £287 offer the first rung of the ladder. Hormozi's Lifetime Value playbook calls this an upsell path. Show it only after the visitor has seen the main offer.
 
 ---
 
 ## Part 4: Guarantee draft (home page)
 
-Your current site says 60 days. You've told me 90 days. Pick one and use it everywhere. I've written this for 90 days.
+This replaces the "60 days" promise on your current site. Take the old wording off everywhere.
 
 > **The Completed Jobs Guarantee**
 >
-> Before we start, we agree a job target with you, based on your area and how much work you can take on. If you don't hit it in your first 90 days, our £1,200 fee stops. We keep working for free until you do.
+> You pay a £750 deposit to get started. Then we agree a job target with you, based on your area and how much work you can take on. You don't pay our £1,200 fee until you hit that target. Until then, we work for free.
 >
 > **What counts as a completed job:**
 > 1. It came from an enquiry our system brought in or tracked: a call to the tracked number, a form, or a WhatsApp message.
@@ -171,28 +173,29 @@ Your current site says 60 days. You've told me 90 days. Pick one and use it ever
 > 4. Log each job's outcome in [the system / a shared sheet] so we can both count them.
 >
 > **What the guarantee doesn't cover:**
-> - Your ad spend. That goes to Google, not to us, so we can't refund it.
+> - Your ad spend. That goes to Google, not to us.
+> - The £750 deposit. [Say what it covers and whether it's ever refunded.]
 > - Jobs you turn down, can't fit in, or price out of.
-> - Weather delays. The 90 days pause for any week you can't work because of weather.
 
 Why this matters: Hormozi's Closing playbook says a guarantee makes "not buying" the riskiest option. But it only works if the buyer believes it. Clear terms are what make it believable.
 
-Two things to keep in mind:
-- **Setting each client's target.** Agree it on the call and write it in the client's agreement. Set it below what you expect them to hit, so you can afford to honour it. For reference, your case study did 9 in 90 days on £2,500 of ad spend.
-- **"Free" means the £1,200 fee only.** The VSL says this too, so nobody feels tricked later.
+Three things to keep in mind:
+- **Setting each client's target.** Agree it on the call and write it in the client's agreement. Set it below what you expect them to hit. For reference, your case study did 9 in 90 days on £2,500 of ad spend.
+- **Your cash flow.** You carry the cost of the work until the target is hit. A target that takes 6 months means 6 months unpaid. Aim for targets most clients hit within [60 to 90] days.
+- **"Free" means the £1,200 fee only.** The deposit and ad spend are still paid. The VSL says this too, so nobody feels tricked later.
 
 ---
 
 ## Part 5: Home page FAQs
 
 **How much does it cost?**
-£[setup] to set up. Then £1,200 every 4 weeks for us to run it. You also pay your ad spend, at least £1,000 every 4 weeks, straight to Google.
+A £750 deposit to start. Our fee is £1,200 every 4 weeks, but it only starts once you hit the job target we agree. You also pay your ad spend, at least £1,000 every 4 weeks, straight to Google.
 
 **How long until I see results?**
-Ads usually start bringing enquiries in the first [1 to 2 weeks]. Roofing jobs then take time to quote, book, finish and get paid. That's why the guarantee runs for 90 days.
+Ads usually start bringing enquiries in the first [1 to 2 weeks]. Roofing jobs then take time to quote, book, finish and get paid. That's why our fee doesn't start until the jobs are done and paid for.
 
 **What if it doesn't work?**
-We agree a job target with you before we start. If you don't hit it in 90 days, our fee stops and we keep working for free until you do. The full terms are above.
+We agree a job target with you before we start. You don't pay our fee until you hit it. The full terms are above.
 
 **Do I have to sign a long contract?**
 [Your answer.]

@@ -20,7 +20,7 @@ If you're a roofer and most of your work comes from word of mouth, watch this.
 
 Word of mouth brings good jobs. But you can't turn it up when the diary goes quiet. You're waiting on people you've never met to mention your name.
 
-In the next few minutes, I'll show you how one roofer got nine paid jobs in 90 days from Google Ads. I'll also tell you why we work for free if we can't do the same for you.
+In the next few minutes, I'll show you how one roofer got nine paid jobs in 90 days from Google Ads. I'll also tell you why you don't pay our monthly fee until we do the same for you.
 
 ### 2. Proof first (0:30 to 1:15)
 
@@ -34,7 +34,7 @@ Every number on screen is from his own Google Ads account, not mine. And it wasn
 
 ### 3. Promise (1:15 to 1:30)
 
-So here's what we do. We get roofers more completed jobs. If we don't, we work for free until we do.
+So here's what we do. We get roofers more completed jobs. And you don't pay our monthly fee until we do.
 
 ### 4. Why this hasn't been fixed yet (1:30 to 2:15)
 
@@ -70,11 +70,11 @@ Other agencies report clicks. We report one number: completed, paid jobs. That's
 
 Here's the deal.
 
-Before we start, we agree a job target with you. If you don't hit it in your first 90 days, our fee stops. We keep working for free until you get there.
+You pay a £750 deposit to get started. Then we agree a job target with you. You don't pay our £1,200 fee until you hit it. Until then, we work for free.
 
 A completed job means a job from an enquiry we brought in, that you quoted, finished, and got paid for in full.
 
-To be straight with you, your ad spend still goes to Google. We can't refund that, because we never touch it. But our fee stops.
+To be straight with you, your ad spend still goes to Google. That's at least £1,000 every four weeks, and we never touch it. But our fee doesn't start until the jobs do.
 
 ### 9. Risks, said out loud (4:20 to 4:50)
 
@@ -88,7 +88,7 @@ You might be thinking a few things.
 
 ### 10. Price and next step (4:50 to 5:15)
 
-It's £[setup] to set up. Then £1,200 every four weeks for us to run it. Plus at least £1,000 every four weeks in ad spend, which you pay straight to Google.
+So it's a £750 deposit to start. At least £1,000 every four weeks in ad spend, which you pay straight to Google. And our £1,200 every four weeks only starts once you've hit your target.
 
 If you want to see whether it would work in your area, book a 15-minute call below. I'll show you what roofing searches look like in your postcode, live on the call. If it's not a fit, I'll tell you.
 
@@ -96,9 +96,9 @@ The button's right under this video.
 
 ---
 
-## VSL 2: GHL offer page (£287/month), about 2.5 minutes
+## VSL 2: GHL offer page (£287 every 4 weeks), about 2.5 minutes
 
-Change the first line to match the ad that sends people here. If the ad says "missed calls", the video opens on missed calls.
+There's no ad for this yet. When you make one, open the video on the same problem the ad leads with.
 
 ### 1. Hook (0:00 to 0:20)
 
@@ -111,6 +111,8 @@ Most roofers I speak to say three or four. Some of those were jobs. And most of 
 It's not your fault. You can't quote, work and answer the phone at the same time.
 
 But the customer doesn't know that. They see a missed call and think you're too busy, or not interested. So they ring the next roofer on the list.
+
+Same with forms and messages. Someone asks for a quote at lunchtime. You see it at 8 at night. By then, they've gone cold.
 
 ### 3. Promise and plan (0:45 to 1:30)
 
@@ -136,12 +138,14 @@ And you see every enquiry on your phone, so nothing gets lost in your texts.
 
 "Is it hard to set up?" No. We do it for you in [X] days.
 
-"Am I locked in?" [Your terms. Example: "No. It's month to month. Cancel any time."]
+"What if it doesn't work for me?" Then you don't pay. You get 28 days free to see it working on your own enquiries.
+
+"Am I locked in?" [Your terms after the trial. Example: "No. Cancel any time."]
 
 ### 6. Price and next step (2:10 to 2:30)
 
-It's £287 a month. [Setup is £X / There's no setup fee.]
+Try it free for 28 days. After that, it's £287 every four weeks.
 
 If one saved enquiry turns into one roof, it's paid for itself many times over.
 
-Hit the button below to [get started / book your setup call].
+Hit the button below to start your free trial.
